@@ -2,5 +2,6 @@ Welcome to the galaxy-integration-ps2 wiki!
 
 # Contents
 
-* [Installation](https://github.com/AHCoder/galaxy-integration-ps2/wiki/Installation)
+* [Installation](Installation)
 * [Configuration](Configuration)
+  * [Choosing method](Configuration#choosing-method)
