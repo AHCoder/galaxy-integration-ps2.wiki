@@ -12,7 +12,7 @@ Decide whether to use the local PCSX2 database (default), the Giant Bomb API (re
 1. When you have an account go here: https://www.giantbomb.com/api/
 2. Set your API key at the authentication prompt when you connect the plugin (don't share this key with anyone)
 
-### Game specific settings
+## Game specific settings
 
 1. Create a folder named "configs" inside "Documents/PCSX2" (the folder containing your bios, savestates etc.).
 2. Set the path to that folder at the authentication prompt and enable the feature by ticking per-game config
@@ -21,7 +21,7 @@ Make sure that the renamed folders have the same name as the corresponding rom w
 e.g. ROM: "Shadow of the Colossus.iso" | FOLDER: "Shadow of the Colossus"
 Without a specific config folder for a game, the default settings will be used.
 
-### Manual game time editing
+## Manual game time editing
 
 Adding game time manually is supported through editing the game times file
 
