@@ -4,7 +4,7 @@ Decide whether to use the local PCSX2 database (default), the Giant Bomb API (re
 
 #### Local PCSX2 database
 
-1. Name all your files exactly as they are in the database (it's stored in the installation folder as GameIndex.txt)
+1. Name all your files exactly as they are in the database
 2. If the name of the game has a ":" simply leave it out of your file name
     
 #### Giant Bomb database
