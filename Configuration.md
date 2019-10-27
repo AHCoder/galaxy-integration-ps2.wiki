@@ -14,4 +14,16 @@ Decide whether to use the local PCSX2 database (default), the Giant Bomb API (re
 
 ### Game specific settings
 
+1. Create a folder named "configs" inside "Documents/PCSX2" (the folder containing your bios, savestates etc.).
+2. Set the path to that folder at the authentication prompt and enable the feature by ticking per-game config
+3. To create settings for a game, copy the "inis" or "inis_1.4.0" folder into the "configs" folder and rename it to match the rom.
+Make sure that the renamed folders have the same name as the corresponding rom without the extension.
+e.g. ROM: "Shadow of the Colossus.iso" | FOLDER: "Shadow of the Colossus"
+Without a specific config folder for a game, the default settings will be used.
+
 ### Manual game time editing
+
+Adding game time manually is supported through editing
+
+1. Open your installation folder after connecting the plugin and your games are added
+2. Open the game times file, find the name of the game you want to edit and change the field time_played to what you want (in minutes)
