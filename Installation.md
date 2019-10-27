@@ -1,0 +1,1 @@
+1. Download this repository, extract the folder from the zip, name it "ps2_1e814707-1fe3-4e1e-86fe-1b8d1b7fac2e" and put it in the installation folder
