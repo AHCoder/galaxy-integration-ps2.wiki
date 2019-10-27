@@ -1,8 +1,8 @@
 # Contents
 
-[Home](Home)
+## [Home](Home)
 
-[Installation](Installation)
+## [Installation](Installation)
 
 ## [Configuration](Configuration)
   [Choosing method](Configuration#choosing-method)
