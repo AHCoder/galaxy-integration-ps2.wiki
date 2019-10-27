@@ -1,9 +1,3 @@
-Index               | Location
-------------------- | --------
-Installation folder | %LOCALAPPDATA%\GOG.com\Galaxy\plugins\installed
-Game times file     | %LOCALAPPDATA%\GOG.com\Galaxy\Configuration\plugins\ps2\games_times.json
-Config file         | %LOCALAPPDATA%\GOG.com\Galaxy\Configuration\plugins\ps2\config.ini
-
 2. Decide whether to use the local PCSX2 database (default), the Giant Bomb API (requires an account) or reading your iso files directly for pulling ids and game names
 
     #### Local PCSX2 database method
