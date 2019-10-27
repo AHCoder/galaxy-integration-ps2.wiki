@@ -1,3 +1,5 @@
+![configuration 1](https://user-images.githubusercontent.com/17903892/67641599-4f2bcf00-f903-11e9-96f0-8a2fbc1c04d4.png)
+
 ## Choosing method
 
 Decide whether to use the local PCSX2 database (default), the Giant Bomb API (requires an account) or reading your iso files directly for pulling ids and game names
