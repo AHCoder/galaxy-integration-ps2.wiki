@@ -23,7 +23,7 @@ Without a specific config folder for a game, the default settings will be used.
 
 ### Manual game time editing
 
-Adding game time manually is supported through editing
+Adding game time manually is supported through editing the game times file
 
 1. Open your installation folder after connecting the plugin and your games are added
 2. Open the game times file, find the name of the game you want to edit and change the field time_played to what you want (in minutes)
