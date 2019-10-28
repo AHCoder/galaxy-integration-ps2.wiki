@@ -23,6 +23,8 @@ Make sure that the renamed folders have the same name as the corresponding rom w
 e.g. ROM: "Shadow of the Colossus.iso" | FOLDER: "Shadow of the Colossus"
 Without a specific config folder for a game, the default settings will be used.
 
+Note: if you wish for PCSX2 to perform a full boot when launching a game, simply place an empty file named "fullboot.ini" in the game's config folder. You can use default settings for this game otherwise and are not required to check "Per-game config".
+
 ## Manual game time editing
 
 Adding game time manually is supported through editing the game times file
