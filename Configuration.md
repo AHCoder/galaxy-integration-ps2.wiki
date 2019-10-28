@@ -29,3 +29,7 @@ Adding game time manually is supported through editing the game times file
 
 1. Open your installation folder after connecting the plugin and your games are added
 2. Open the game times file, find the name of the game you want to edit and change the field time_played to what you want (in minutes)
+
+Note: The plugin tracks the PCSX2 process that is launched when you click on "play",
+so only launch your roms from within Galaxy. Starting a game and then choosing another rom
+from within PCSX2 itself will continue tracking game time for the first game.
